@@ -38,7 +38,8 @@ const ProductsSection = () => {
         {products.map((product, index) => (
           <div
             key={index}
-            className="min-w-[300px] flex-shrink-0 bg-white rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300"
+            className="max-w-[300px] flex-shrink-0 bg-white rounded-lg 
+            shadow-lg hover:shadow-2xl transition-shadow duration-300"
           >
             <img
               src={product.image}
