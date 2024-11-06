@@ -33,7 +33,7 @@ const services = [
   { 
     icon: FaChartLine, 
     title: "Commodity Trading", 
-    description: "MyDeeds specializes in trading high-quality agricultural commodities such as Non-GMO and GMO soybeans, corn, wheat, barley, and sugar. We source directly from reliable producers in the USA and Brazil, ensuring competitive pricing, quality, and adherence to rigorous food safety standards. Our relationships with suppliers and our extensive geographic reach (covering Asia, the Middle East, and Europe) allow us to meet diverse global demands effectively." 
+    description: "MyDeeds addresses the growing need for smarter trade by sourcing high-quality commodities and facilitating international trade, with a focus on soybeans, corn, wheat, barley, and sugar. The company offers competitive pricing and ensures quality delivery through a network of sourcing personnel and strong relationships with end-suppliers. Additionally, MyDeeds provides paymaster services to manage escrow accounts for global business transactions, ensuring funds are distributed according to contractual terms, all while maintaining a reasonable fee structure and a professional team for smooth transactions." 
   },
   { 
     icon: FaDollarSign, 

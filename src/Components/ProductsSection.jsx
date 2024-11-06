@@ -43,7 +43,7 @@ const ProductsSection = () => {
             <img
               src={product.image}
               alt={`${product.name}`}
-              className="h-48 w-full object-cover rounded-t-lg"
+              className="h-48 w-full sm:w-1/2 object-cover rounded-t-lg"
             />
             <div className="p-6 text-center">
               <h3 className="text-2xl font-semibold text-gray-800">{product.name}</h3>
