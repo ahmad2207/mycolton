@@ -5,7 +5,7 @@ const HeroSection = () => {
   return ( 
     <section className=" h-[664px]" style={{ backgroundImage: `url(${background})`, backgroundSize: 'cover', backgroundPosition: 'center' }}>
       <div className="flex flex-col items-center justify-center h-full bg-black bg-opacity-60 text-white px-4 text-center">
-        <h1 className="text-5xl font-bold items-center text-white">Bridging Worlds in Commodity Trading</h1>
+        <h1 className="text-5xl font-bold items-center text-white">Bridging Worlds...</h1>
         <p className="mt-4 text-lg max-w-md mx-auto">Your global partner for seamless trade execution and advisory services.</p>
         <div className="mt-6 space-x-4">
           <a href="#contact" className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-full">Contact Us</a>
