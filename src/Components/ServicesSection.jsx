@@ -40,11 +40,12 @@ const services = [
     title: "Trade Financing", 
     description: "At MyDeeds, we address the working capital needs of importers, exporters, and logistics firms by facilitating access to capital through partnerships with premier funders. Our trade finance solutions include structuring Standby Letters of Credit (SBLC), Documentary Letters of Credit (DLC), and other financial instruments to support seamless international transactions." 
   },
-  { 
-    icon: FaHandshake, 
-    title: "Brokering", 
-    description: "With a vast network of trusted buyers and suppliers globally, MyDeeds excels in brokering large-scale agri-commodity deals. We ensure smooth negotiations and optimal terms for both buyers and sellers while handling due diligence, regulatory compliance, and quality assurance for grains, soybeans, corn, and more." 
-  },
+  // { 
+  
+  //   icon: FaHandshake, 
+  //   title: "Brokering", 
+  //   description: "With a vast network of trusted buyers and suppliers globally, MyDeeds excels in brokering large-scale agri-commodity deals. We ensure smooth negotiations and optimal terms for both buyers and sellers while handling due diligence, regulatory compliance, and quality assurance for grains, soybeans, corn, and more." 
+  // },
   { 
     icon: FaFileContract, 
     title: "Consultancy & Contracts", 

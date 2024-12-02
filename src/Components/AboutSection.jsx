@@ -31,7 +31,7 @@ const AboutSection = () => {
         
         {/* Text Content */}
         <div className="md:w-1/2 lg:pr-12">
-          <h2 className="text-4xl font-bold text-gray-800">Who We Are</h2>
+          <h2 className="text-4xl font-bold text-gray-800">Who We Are?</h2>
           <p className="mt-6 text-lg text-gray-700 leading-relaxed">
             We are a team of vibrant, professional individuals with the <span className="font-semibold">vision of an EAGLE</span> and the <span className="font-semibold">heart of a LION</span>. Together, we bring cutting-edge thinking and best practices to meet our clients' needs.
           </p>
