@@ -3,7 +3,8 @@ import Navbar from "./Components/Navbar";
 import HeroSection from "./Components/HeroSection";
 import AboutSection from "./Components/AboutSection";
 import ServicesSection from "./Components/ServicesSection";
-import ProductsSection from "./Components/ProductsSection";
+// import ProductsSection from "./Components/ProductsSection";
+import ArticlesSection from "./Components/ArticlesSection";
 import WhyChooseUs from "./Components/WhyChooseUs";
 import ContactSection from "./Components/ContactSection";
 import Footer from "./Components/Footer";
@@ -15,7 +16,7 @@ function App() {
       <HeroSection />
       <AboutSection />
       <ServicesSection />
-      <ProductsSection />
+      <ArticlesSection />
       <WhyChooseUs />
       <ContactSection />
       <Footer />
