@@ -97,7 +97,7 @@ const Navbar = () => {
             isOpen ? "block" : "hidden"
           } absolute md:relative top-full left-0 w-full md:w-auto md:flex md:items-center bg-[#e19d29] md:bg-transparent space-y-4 md:space-y-0 md:space-x-8 text-white font-semibold md:text-gray-800 mt-4 md:mt-0`}
         >
-          {["about", "services", "products", "why-choose-us", "contact"].map((section, index) => (
+          {["about", "services", "articles", "why-choose-us", "contact"].map((section, index) => (
             <Link
               key={index}
               to={section}
