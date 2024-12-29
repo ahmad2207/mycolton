@@ -1,5 +1,6 @@
+
 // import React from "react";
-// import articleImage1 from "../assets/images/articleImage1.png" // Replace with actual image path
+// import articleImage1 from "../assets/images/articleImage1.png"; // Replace with actual image path
 // import articleImage2 from "../assets/images/articleImage2.png"; // Replace with actual image path
 
 // const ArticlesSection = () => {
@@ -24,33 +25,33 @@
 //   return (
 //     <section id="articles" className="py-20 bg-gray-100">
 //       <div className="text-center mb-12">
-//         <h2 className="text-4xl font-bold text-gray-800">Latest Articles</h2>
+//         <h2 className="text-4xl font-extrabold text-gray-800">Latest Articles</h2>
 //         <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
 //           Stay informed with our latest insights and stories about venture capital, trade, and global markets.
 //         </p>
 //       </div>
 
-//       <div className="flex overflow-x-auto space-x-6 px-4 m-4 ml-2 md:px-10 lg:justify-center">
+//       <div className="flex overflow-x-auto space-x-8 px-4 md:px-10 lg:justify-center">
 //         {articles.map((article, index) => (
 //           <div
 //             key={index}
-//             className="min-w-[300px] flex-shrink-0 bg-white rounded-lg shadow-lg hover:shadow-2xl transition-shadow duration-300"
+//             className="min-w-[250px] max-w-[500px] flex-shrink-0 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300"
 //           >
 //             {/* Article Image */}
 //             <img
 //               src={article.image}
 //               alt={article.title}
-//               className="h-48 w-full object-cover rounded-t-lg"
+//               className="h-36 w-full object-cover rounded-t-lg"
 //             />
 //             {/* Article Details */}
-//             <div className="p-6">
-//               <h3 className="text-xl font-semibold text-gray-800">{article.title}</h3>
-//               <p className="text-gray-600 mt-2">{article.description}</p>
+//             <div className="p-4">
+//               <h3 className="text-lg font-semibold text-gray-800">{article.title}</h3>
+//               <p className="text-sm text-gray-600 mt-2">{article.description}</p>
 //               <a
 //                 href={article.link}
 //                 target="_blank"
 //                 rel="noopener noreferrer"
-//                 className="inline-block mt-4 text-blue-500 hover:underline font-semibold"
+//                 className="inline-block mt-4 text-blue-500 hover:underline font-medium"
 //               >
 //                 Read More
 //               </a>
@@ -65,8 +66,12 @@
 // export default ArticlesSection;
 
 import React from "react";
-import articleImage1 from "../assets/images/articleImage1.png"; // Replace with actual image path
-import articleImage2 from "../assets/images/articleImage2.png"; // Replace with actual image path
+import articleImage1 from "../assets/images/articleImage1.png";
+import articleImage2 from "../assets/images/articleImage2.png";
+import { motion } from "framer-motion";
+import { BsArrowRight } from "react-icons/bs"; // For scroll indicators
+import { useRef } from 'react';
+
 
 const ArticlesSection = () => {
   const articles = [
@@ -87,44 +92,90 @@ const ArticlesSection = () => {
     // Add more articles here as needed
   ];
 
+    const sectionVariants = {
+        hidden: { opacity: 0, y: 50 },
+        visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeInOut" } },
+    };
+
+    const articleVariants = {
+        hidden: { opacity: 0, x: 100 },
+        visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: "easeOut" } },
+    };
+
+     const scrollRef = useRef(null);
+
+    const handleScroll = (scrollAmount) => {
+    if (scrollRef.current) {
+      scrollRef.current.scrollLeft += scrollAmount;
+      }
+  };
   return (
-    <section id="articles" className="py-20 bg-gray-100">
-      <div className="text-center mb-12">
-        <h2 className="text-4xl font-bold text-gray-800">Latest Articles</h2>
-        <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+    <motion.section
+        id="articles"
+        className="py-20 bg-gray-50 relative overflow-hidden"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        variants={sectionVariants}
+    >
+      <div className="text-center mb-12 px-6">
+        <h2 className="text-4xl font-extrabold text-gray-900 relative before:content-[''] before:block before:absolute before:-bottom-2 before:left-1/2 before:-translate-x-1/2 before:w-24 before:h-1 before:bg-blue-500">
+            Latest Articles
+        </h2>
+        <p className="mt-4 text-gray-700 max-w-2xl mx-auto leading-relaxed">
           Stay informed with our latest insights and stories about venture capital, trade, and global markets.
         </p>
       </div>
 
-      <div className="flex overflow-x-auto space-x-8 px-4 md:px-10 lg:justify-center">
+        <div className="relative flex overflow-x-auto space-x-8 px-6 md:px-10 lg:px-20 pb-6" ref={scrollRef}>
         {articles.map((article, index) => (
-          <div
+          <motion.div
             key={index}
-            className="min-w-[250px] max-w-[500px] flex-shrink-0 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300"
+            className="min-w-[300px] max-w-[450px] flex-shrink-0 bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 "
+            variants={articleVariants}
           >
             {/* Article Image */}
+            <div className="relative">
             <img
               src={article.image}
               alt={article.title}
-              className="h-36 w-full object-cover rounded-t-lg"
+              className="h-40 w-full object-cover rounded-t-2xl"
             />
+              <div className="absolute inset-0 bg-black opacity-20 rounded-t-2xl"></div>
+              </div>
             {/* Article Details */}
-            <div className="p-4">
-              <h3 className="text-lg font-semibold text-gray-800">{article.title}</h3>
-              <p className="text-sm text-gray-600 mt-2">{article.description}</p>
-              <a
-                href={article.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block mt-4 text-blue-500 hover:underline font-medium"
+              <div className="p-6 flex flex-col h-auto">
+                  <h3 className="text-xl font-semibold text-gray-800 mb-2">{article.title}</h3>
+              <p className="text-gray-600 text-sm leading-relaxed flex-grow mb-4">{article.description}</p>
+                <a
+                    href={article.link}
+                  target="_blank"
+                    rel="noopener noreferrer"
+                  className="mt-2 inline-flex items-center text-blue-500 hover:text-blue-600 transition-colors font-medium"
               >
-                Read More
-              </a>
+                Read More <BsArrowRight className="ml-1"/>
+                  </a>
             </div>
-          </div>
+          </motion.div>
         ))}
-      </div>
-    </section>
+         </div>
+
+      {/* Scroll Indicator Buttons */}
+      <div className="absolute bottom-0 left-0 right-0 flex justify-center space-x-4 mt-4">
+            <button
+                onClick={() => handleScroll(-300)}
+                className="bg-gray-200 hover:bg-gray-300 text-gray-700 rounded-full p-2 focus:outline-none transition-colors"
+            >
+              <BsArrowRight className="rotate-180"/>
+            </button>
+            <button
+                onClick={() => handleScroll(300)}
+                className="bg-gray-200 hover:bg-gray-300 text-gray-700 rounded-full p-2 focus:outline-none transition-colors"
+            >
+                <BsArrowRight />
+            </button>
+            </div>
+    </motion.section>
   );
 };
 
