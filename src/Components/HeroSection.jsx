@@ -33,53 +33,46 @@
 //   );
 // };
 
-import React, { useState, useEffect } from "react";
+import React from "react";
+import heroBg from "../assets/images/hero.png";
 
-// Import multiple background imagespm
-import bg1 from "../assets/images/bg.jpg";
-import bg2 from "../assets/images/bg2.png";
-import bg3 from "../assets/images/bg3.png";
-
-const HeroSection = () => {
-  const backgrounds = [bg1, bg2, bg3]; // Array of background images
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  useEffect(() => {
-    // Automatically change the background every 5 seconds
-    const interval = setInterval(() => {
-      setCurrentIndex((prevIndex) => (prevIndex + 1) % backgrounds.length);
-    }, 5000); // Change every 5 seconds
-
-    return () => clearInterval(interval); // Cleanup interval on component unmount
-  }, [backgrounds.length]);
-
-  return (
-    <section
-      className="relative h-[664px] transition-all duration-1000"
+const HeroSection = () => (
+  <section
+    id="home"
+    className="relative text-white bg-cover bg-center"
+    style={{
+      backgroundImage: `url(${heroBg})`,
+      backgroundColor: "#0A2463",
+      height: "813px",
+    }}
+  >
+    {/* <div
+      className="absolute inset-0"
       style={{
-        backgroundImage: `url(${backgrounds[currentIndex]})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
+        background:
+          "linear-gradient(30deg, rgba(10,36,99,0.85) 0%, rgba(30,58,138,0.55) 50%, rgba(30,40,50,0.15) 100%)",
       }}
-    >
-      {/* Overlay */}
-      <div className="flex flex-col items-center justify-center h-full bg-black bg-opacity-60 text-center px-4 text-white">
-        <h1 className="text-5xl font-bold">Bridging Worlds...</h1>
-        <p className="mt-4 text-lg max-w-md mx-auto">
-          Your global partner for seamless trade execution and advisory services.
+    /> */}
+
+    <div className="relative z-10 h-full flex items-center">
+      <div className="px-6 md:ml-16 text-center md:text-left max-w-2xl mx-auto md:mx-0">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">
+          Powering Africa's Energy Future
+        </h1>
+        <p className="text-base sm:text-lg md:text-xl mb-8 leading-relaxed">
+          Leading Nigerian oil and gas solutions provider delivering sustainable energy through innovation, safety, and engineering excellence. 90% indigenous workforce driving global standards.
         </p>
-        <div className="mt-6 space-x-4">
-          <a href="#contact" className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-full">
-            Contact Us
-          </a>
-          <a href="#services" className="bg-white hover:bg-gray-200 text-gray-900 px-6 py-3 rounded-full">
+        <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center md:justify-start">
+          <button className="bg-[#BC9C22] text-white px-6 py-3 rounded-lg shadow-md hover:bg-blue-900">
             Learn More
-          </a>
+          </button>
+          <button className="bg-transparent border border-white text-white px-6 py-3 rounded-lg shadow-md hover:bg-white hover:text-[#228B22]">
+            Contact Us
+          </button>
         </div>
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default HeroSection;
-

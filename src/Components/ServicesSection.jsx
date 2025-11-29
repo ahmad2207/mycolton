@@ -1,173 +1,112 @@
-
-
-// import React from "react";
-// import { FaChartLine, FaDollarSign, FaFileContract } from "react-icons/fa";
-// import background from "../assets/images/bgimage.png";
-
-// const services = [
-//   {
-//     icon: FaChartLine,
-//     title: "Commodity Trading",
-//     description:
-//       "MyDeeds addresses the growing need for smarter trade by sourcing high-quality commodities and facilitating international trade, with a focus on soybeans, corn, wheat, barley, and sugar. The company offers competitive pricing and ensures quality delivery through a network of sourcing personnel and strong relationships with end-suppliers. Additionally, MyDeeds provides paymaster services to manage escrow accounts for global business transactions, ensuring funds are distributed according to contractual terms, all while maintaining a reasonable fee structure and a professional team for smooth transactions.",
-//   },
-//   {
-//     icon: FaDollarSign,
-//     title: "Trade Financing",
-//     description:
-//       "At MyDeeds, we address the working capital needs of importers, exporters, and logistics firms by facilitating access to capital through partnerships with premier funders. Our trade finance solutions include structuring Standby Letters of Credit (SBLC), Documentary Letters of Credit (DLC), and other financial instruments to support seamless international transactions.",
-//   },
-//   {
-//     icon: FaFileContract,
-//     title: "Consultancy & Contracts",
-//     description:
-//       "Our consultancy offers comprehensive services in international trade and market entry strategies. Additionally, MyDeeds provides contract services, including drafting, reviewing, and negotiating trade agreements, and securing financial instruments like SBLCs and escrow arrangements to ensure smooth, secure international transactions.",
-//   },
-// ];
-
-// const ServicesSection = () => {
-//   return (
-//     <section
-//       id="services"
-//       className="py-20 bg-cover bg-center relative"
-//       style={{
-//         backgroundImage: `url(${background})`,
-//         backgroundSize: "cover",
-//         backgroundPosition: "center",
-//       }}
-//     >
-//       {/* Overlay */}
-//       <div className="absolute inset-0 bg-black opacity-60"></div>
-
-//       <div className="container relative mx-auto bg-white bg-opacity-80 py-12 px-6 lg:px-16 rounded-lg shadow-xl">
-//         <h2 className="text-4xl font-extrabold text-center text-gray-900">
-//           Our Core Services
-//         </h2>
-//         <p className="text-center text-gray-700 mt-4 mb-10 max-w-3xl mx-auto">
-//           MyDeeds offers a unique suite of services tailored for global trade in
-//           soft commodities, leveraging our expertise and professional networks
-//           to deliver sustainable growth for our clients.
-//         </p>
-
-//         {/* Services */}
-//         <div className="space-y-10 lg:space-y-14">
-//           {services.map((service, index) => (
-//             <div
-//               key={index}
-//               className="flex flex-col lg:flex-row items-center lg:items-start bg-gray-50 p-8 lg:p-12 rounded-lg shadow-md hover:shadow-xl transition-shadow"
-//             >
-//               <div className="text-blue-600 text-6xl lg:text-7xl flex-shrink-0">
-//                 <service.icon />
-//               </div>
-//               <div className="lg:ml-8 mt-6 lg:mt-0 text-center lg:text-left">
-//                 <h3 className="text-2xl font-bold text-gray-900">
-//                   {service.title}
-//                 </h3>
-//                 <p className="mt-4 text-gray-700 leading-relaxed">
-//                   {service.description}
-//                 </p>
-//               </div>
-//             </div>
-//           ))}
-//         </div>
-//       </div>
-//     </section>
-//   );
-// };
-
-// export default ServicesSection;
-
 import React from "react";
-import { FaChartLine, FaDollarSign, FaFileContract } from "react-icons/fa";
-import background from "../assets/images/bgimage.png";
-import { motion } from "framer-motion"; // Import motion from framer-motion
+import prog1 from "../assets/images/ser1.png"; 
+import prog2 from "../assets/images/ser2.png";
+import prog3 from "../assets/images/serv1.png";
+import prog4 from "../assets/images/ser3.png";
+import prog5 from "../assets/images/serv7.png";
+import prog6 from "../assets/images/serv5.png";
+import prog7 from "../assets/images/serv6.png";
+import prog8 from "../assets/images/serv2.png";
+import prog9 from "../assets/images/serv8.png";
 
-const services = [
+const programs = [
   {
-    icon: FaChartLine,
-    title: "Commodity Trading",
-    description:
-      "MyDeeds addresses the growing need for smarter trade by sourcing high-quality commodities and facilitating international trade, with a focus on soybeans, corn, wheat, barley, and sugar. The company offers competitive pricing and ensures quality delivery through a network of sourcing personnel and strong relationships with end-suppliers. Additionally, MyDeeds provides paymaster services to manage escrow accounts for global business transactions, ensuring funds are distributed according to contractual terms, all while maintaining a reasonable fee structure and a professional team for smooth transactions.",
+    img: prog1,
+    title: "Upstream Exploration",
+    desc: "2D & 3D seismic acquisition, well design, directional drilling, reservoir modeling, and production optimization",
+    link: "/services#upstream",
   },
   {
-    icon: FaDollarSign,
-    title: "Trade Financing",
-    description:
-      "At MyDeeds, we address the working capital needs of importers, exporters, and logistics firms by facilitating access to capital through partnerships with premier funders. Our trade finance solutions include structuring Standby Letters of Credit (SBLC), Documentary Letters of Credit (DLC), and other financial instruments to support seamless international transactions.",
+    img: prog2,
+    title: "Midstream Operations",
+    desc: "Crude oil processing, pipeline development, transportation infrastructure, and gas processing aligned with Decade of Gas.",
+    link: "/services#midstream",
   },
   {
-    icon: FaFileContract,
-    title: "Consultancy & Contracts",
-    description:
-      "Our consultancy offers comprehensive services in international trade and market entry strategies. Additionally, MyDeeds provides contract services, including drafting, reviewing, and negotiating trade agreements, and securing financial instruments like SBLCs and escrow arrangements to ensure smooth, secure international transactions.",
+    img: prog3,
+    title: "Technical Capabilities",
+    desc: "Modern engineering equipment, OEM partnerships, data-driven operations, R&D, and petroleum engineering innovation.",
+    link: "/services#technical",
+  },
+  {
+    img: prog4,
+    title: "Health Safety & Environment",
+    desc: "We prioritise 'Zero Harm' and environmental responsibility, complying with ISO standards and fostering a “Zero Incident” culture.",
+    link: "/services#hse",
+  },
+  {
+    img: prog5,
+    title: "Quality Assurance",
+    desc: "Quality management ensures projects meet specifications, standards, and compliance through audits, training, and feedback.",
+    link: "/services#quality",
+  },
+  {
+    img: prog6,
+    title: "Local Content Development",
+    desc: "Employing over 90% Nigerian professionals, prioritizing local vendors, and offering a Local Content Training Program.",
+    link: "/services#local-content",
+  },
+  {
+    img: prog7,
+    title: "Corporate Social Responsibilty",
+    desc: "Investing in communities through education, health, infrastructure, and environmental initiatives.",
+    link: "/services#csr",
+  },
+  {
+    img: prog8,
+    title: "Strategic Partnership",
+    desc: "Partnerships with technology providers and operators supporting energy transition and project expansion.",
+    link: "/services#strategic-partnership",
+  },
+  {
+    img: prog9,
+    title: "Regulatory Compliance",
+    desc: "MyColton adheres to regulations and pursues certifications to lead Africa's energy revolution.",
+    link: "/services#regulatory",
   },
 ];
 
 const ServicesSection = () => {
-    const sectionVariants = {
-        hidden: { opacity: 0 },
-        visible: { opacity: 1, transition: { duration: 1, ease: "easeOut" } },
-    };
-
-    const serviceVariants = {
-        hidden: { opacity: 0, y: 50 },
-        visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeInOut" } },
-    };
   return (
-    <motion.section
-      id="services"
-      className="py-20 bg-cover bg-center relative"
-      style={{
-        backgroundImage: `url(${background})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
-       initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true }}
-      variants={sectionVariants}
-    >
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-black opacity-70 "></div>
-
-      <div className="container relative mx-auto bg-white bg-opacity-90 py-12 px-6 lg:px-16 rounded-2xl shadow-2xl">
-        <h2 className="text-4xl font-extrabold text-center text-gray-900 relative before:content-[''] before:block before:absolute before:-bottom-2 before:left-1/2 before:-translate-x-1/2 before:w-24 before:h-1 before:bg-blue-500">
-          Our Core Services
-        </h2>
-        <p className="text-center text-gray-700 mt-4 mb-12 max-w-3xl mx-auto leading-relaxed">
-          MyDeeds offers a unique suite of services tailored for global trade in
-          soft commodities, leveraging our expertise and professional networks
-          to deliver sustainable growth for our clients.
+    <section id="services" className="bg-white py-16 px-6">
+      <div className="max-w-6xl mx-auto text-center">
+        <h2 className="text-3xl font-bold">BUSINESS AREAS & SERVICES</h2>
+        <h3 className="text-xl font-bold text-[#BC9C22] mt-4">
+          Comprehensive Energy Solutions
+        </h3>
+        <p className="max-w-3xl mx-auto text-center mt-4">
+          From exploration to distribution, we deliver end-to-end oil and gas services
         </p>
-
-        {/* Services */}
-        <div className="space-y-12 lg:space-y-16">
-          {services.map((service, index) => (
-              <motion.div
-                  key={index}
-                  className="flex flex-col lg:flex-row items-center lg:items-start bg-gray-50 p-8 lg:p-12 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300"
-                   variants={serviceVariants}
-              >
-              <motion.div
-                className="text-blue-600 text-6xl lg:text-7xl flex-shrink-0"
-                  whileHover={{ scale: 1.1 }}
-                  transition={{ duration: 0.3, ease: "easeInOut" }}
-                >
-                <service.icon />
-              </motion.div>
-              <div className="lg:ml-10 mt-6 lg:mt-0 text-center lg:text-left">
-                <h3 className="text-2xl font-bold text-gray-900 mb-2">
-                  {service.title}
-                </h3>
-                <p className="mt-2 text-gray-700 leading-relaxed">
-                  {service.description}
-                </p>
-              </div>
-              </motion.div>
-          ))}
-        </div>
       </div>
-    </motion.section>
+
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto mt-10">
+        {programs.map((p, i) => (
+          <article
+            key={i}
+            className={`bg-white rounded-lg shadow overflow-hidden flex flex-col ${
+              i >= 3 ? "md:col-span-2 lg:col-span-1 lg:mx-auto" : ""
+            }`}
+          >
+            <img
+              src={p.img}
+              alt={p.title}
+              className="h-44 w-full object-cover"
+            />
+            <div className="p-6 flex-1 flex flex-col text-center">
+              <h3 className="text-lg font-semibold ">{p.title}</h3>
+              <p className="text-sm mt-2 flex-1">{p.desc}</p>
+
+              <a
+                href={p.link}
+                className="mt-4 inline-block px-4 py-2 border text-center border-[#031b33] text-[#031b33] font-semibold rounded-md hover:bg-[#031b33] hover:text-white transition"
+              >
+                Learn More
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
   );
 };
 

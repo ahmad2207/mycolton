@@ -1,27 +1,29 @@
 // import React from "react";
-import Navbar from "./Components/Navbar";
-import HeroSection from "./Components/HeroSection";
-import AboutSection from "./Components/AboutSection";
-import ServicesSection from "./Components/ServicesSection";
-// import ProductsSection from "./Components/ProductsSection";
-import ArticlesSection from "./Components/ArticlesSection";
-import WhyChooseUs from "./Components/WhyChooseUs";
-import ContactSection from "./Components/ContactSection";
-import Footer from "./Components/Footer";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import LandingPage from "./Pages/LandingPage";
+import AboutUsPage from "./Pages/AboutUsPage";
+import ServicesPage from "./Pages/ServicesPage";
+import TeamPage from "./Pages/TeamPage";
+import Contact from "./Pages/Contact";
 
 function App() {
   return (
     <div className="font-sans text-gray-900">
-      <Navbar />
-      <HeroSection />
-      <AboutSection />
-      <ServicesSection />
-      <ArticlesSection />
-      <WhyChooseUs />
-      <ContactSection />
-      <Footer />
+      
+      <Router>
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/about" element={<AboutUsPage />} />
+        <Route path="/services" element={<ServicesPage />} />
+        <Route path="/team" element={<TeamPage />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </Router>
+      
+      
     </div>
   );
 }
 
 export default App;
+
