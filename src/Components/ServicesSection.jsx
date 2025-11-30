@@ -83,7 +83,7 @@ const ServicesSection = () => {
         {programs.map((p, i) => (
           <article
             key={i}
-            className={`bg-white rounded-lg shadow overflow-hidden flex flex-col ${
+            className={`bg-white rounded-lg shadow-xl overflow-hidden flex flex-col ${
               i >= 3 ? "md:col-span-2 lg:col-span-1 lg:mx-auto" : ""
             }`}
           >

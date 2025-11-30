@@ -81,7 +81,7 @@ const TeamSection = () => {
               {/* <p className="text-[#FFC843] font-semibold mb-3 uppercase text-sm tracking-wide">
                 {member.title}
               </p> */}
-              <p className="text-sm text-base leading-relaxed">
+              <p className=" text-base leading-relaxed">
                 {member.description}
               </p>
             </div>
